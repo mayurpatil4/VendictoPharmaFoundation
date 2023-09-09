@@ -16,7 +16,7 @@ async function submitVolunteerForm(event) {
   console.log(volunteer);
 
   try{
-    const response = await fetch("http://localhost:8080/volunteers", {
+    const response = await fetch("https://vendicto-backend.onrender.com/volunteers", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
